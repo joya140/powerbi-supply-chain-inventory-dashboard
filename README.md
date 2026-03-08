@@ -1,4 +1,4 @@
-# powerbi-supply-chain-inventory-dashboard
+
 # Supply Chain & Inventory Analytics Dashboard (Power BI)
 
 ## Project Overview
