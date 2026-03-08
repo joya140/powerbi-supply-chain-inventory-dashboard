@@ -38,8 +38,4 @@ Dimension Tables:
 - Supplier Master
 - Calendar Table
 
-## Screenshots
-(Add dashboard screenshots here)
 
-## Author
-Your Name
